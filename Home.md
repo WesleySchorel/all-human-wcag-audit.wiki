@@ -1,20 +1,35 @@
 # WCAG-Audit
 ## Lighthouse audit
-Ik heb de toegankelijkheids test van Lighthouse uitgevoerd op de Nederlandse website: [Uithoorn.nl](https://www.uithoorn.nl/)
-### Score
-![image](https://user-images.githubusercontent.com/112857487/197737466-86059a9b-5765-42db-af4c-490881d1c87b.png)
+Ik heb de toegankelijkheids test van Lighthouse uitgevoerd op de Nederlandse website: [9292.nl](https://9292.nl/)
 
-### Lighthouse rapport
-Volgens de toegankelijkheids test van Lighthouse zijn deze audits geslaagd op de website van: [Uithoorn.nl](https://www.uithoorn.nl/)
+## Lighthouse score:
+Volgens de accessibility test van lighthouse heeft de [9292.nl](https://9292.nl/) website een score van 92.
 
-![image](https://user-images.githubusercontent.com/112857487/197737904-528f9e86-fd1c-4f97-863d-7f930ce523e8.png)
-![image](https://user-images.githubusercontent.com/112857487/197738047-1d220a6d-d88e-497a-a10d-faab2c9fc897.png)
-![image](https://user-images.githubusercontent.com/112857487/197738123-26c4a29e-69e3-4d42-ae16-b1bc8b515933.png)
+![image](https://user-images.githubusercontent.com/112857487/197853145-8b6249cf-0a44-4f89-8fc6-287a9ec3b4a3.png)
 
-### Problemen
-![image](https://user-images.githubusercontent.com/112857487/197738346-01c3f498-69e5-4dce-9596-a5053c9335d2.png)
+## Vastgestelde problemen:
+Volgens de accessibility test van lighthouse heeft de [9292.nl](https://9292.nl/) website deze problemen:
+* [aria-*] attributes komen niet overeen met hun roles.
+* Achtergrond- en voorgrondkleuren hebben onvoldoende contrastverhouding.
 
-### Handmatige test
-Nog mee bezig
+## Uitleg vastgestelde problemen:
+* Elke ARIA `role` ondersteunt een specifieke subset van `aria-*` attributes. Als deze niet overeenkomen, worden de `aria-*` attributes ongeldig.
+* Tekst met een laag contrast is voor veel gebruikers moeilijk of onmogelijk te lezen.
+
+## Oplossing vastgestelde problemen:
+
+## Handmatig testen:
+Ik heb de [9292.nl](https://9292.nl/) website handmatig getest zoals het artikel "How To Do an Accessibility Review" aanraad.
+### Navigatie met toetsenbord:
+**Key points**
+Ik ben begonnen met het doorlopen van de website. Met behulp van de tab toets kan je volledig besturen.
+
+**Just because something is focusable doesn’t mean it’s usable **
+Alles waar je door middel van de tab toets kan komen kan je een interactie doen.
+
+**Don’t forget offscreen content**
+Er is geen sprake van content die niet zichtbaar is.
+
+
 
 
