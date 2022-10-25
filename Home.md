@@ -1,1 +1,9 @@
-Welcome to the all-human-wcag-audit wiki!
+# WCAG-Audit
+### Lighthouse audit
+### Score
+### Lighthouse rapport
+### Problemen
+### Handmatige test
+
+
+
