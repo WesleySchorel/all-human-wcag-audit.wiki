@@ -1,5 +1,5 @@
 # WCAG-Audit
-### Lighthouse audit
+## Lighthouse audit
 ### Score
 ### Lighthouse rapport
 ### Problemen
