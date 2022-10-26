@@ -29,6 +29,11 @@ Volgens de accessibility test van lighthouse heeft de [9292.nl](https://9292.nl/
 * [aria-*] attributes komen niet overeen met hun roles.
 * Achtergrond- en voorgrondkleuren hebben onvoldoende contrastverhouding.
 
+![image](https://user-images.githubusercontent.com/112857487/197987655-54a3966e-ab66-45b1-b042-903b21903bfa.png)
+
+![image](https://user-images.githubusercontent.com/112857487/197987716-41909979-476a-43d3-abb4-fd5a3599f80c.png)
+
+
 ## Uitleg vastgestelde problemen:
 * Elke ARIA `role` ondersteunt een specifieke subset van `aria-*` attributes. Als deze niet overeenkomen, worden de `aria-*` attributes ongeldig.
 * Tekst met een laag contrast is voor veel gebruikers moeilijk of onmogelijk te lezen.
