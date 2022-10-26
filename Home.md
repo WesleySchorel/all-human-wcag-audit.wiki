@@ -45,7 +45,6 @@ Volgens de accessibility test van lighthouse heeft de [9292.nl](https://9292.nl/
 
 ## Handmatig testen:
 Ik heb de [9292.nl](https://9292.nl/) website handmatig getest zoals het artikel "How To Do an Accessibility Review" aanraad.
-
 ### Navigatie met toetsenbord:
 **Key points:**
 Ik ben begonnen met het doorlopen van de website. Met behulp van de tab toets kan je volledig besturen.
@@ -55,6 +54,10 @@ Alles waar je door middel van de tab toets kan komen kan je een interactie doen.
 
 **Don’t forget offscreen content:**
 Er is geen sprake van content die niet zichtbaar is.
+
+### Navigatie met screenreader
+
+
 
 
 
