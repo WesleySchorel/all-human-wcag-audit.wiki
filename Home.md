@@ -39,17 +39,23 @@ Volgens de accessibility test van lighthouse heeft de [9292.nl](https://9292.nl/
 * Tekst met een laag contrast is voor veel gebruikers moeilijk of onmogelijk te lezen.
 
 ## Oplossing vastgestelde problemen:
+* Gebruik de juiste ARIA Attributes en verander deze op toegestaande de plaatsen.
+* Test met de toegestaande de contrast verhoudingen en pas de huidige aan.
+
 
 ## Handmatig testen:
 Ik heb de [9292.nl](https://9292.nl/) website handmatig getest zoals het artikel "How To Do an Accessibility Review" aanraad.
 ### Navigatie met toetsenbord:
 **Key points:**
+
 Ik ben begonnen met het doorlopen van de website. Met behulp van de tab toets kan je volledig besturen.
 
 **Just because something is focusable doesn’t mean it’s usable:**
+
 Alles waar je door middel van de tab toets kan komen kan je een interactie doen.
 
 **Don’t forget offscreen content:**
+
 Er is geen sprake van content die niet zichtbaar is.
 
 
