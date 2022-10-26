@@ -16,6 +16,13 @@ Volgens de toegankelijkheids test van Lighthouse is de [9292.nl](https://9292.nl
 ![image](https://user-images.githubusercontent.com/112857487/197984198-624e520e-0db5-4494-bf50-dc28cea6170f.png)
 
 
+Een uitgebreidere uitleg van een paar audits:
+
+* `<html>` element heeft het juiste `[lang]` attribute. Dit helpt een screenreader de juiste tekst voor telezen.
+* De buttons hebben een toegankelijke naam, dit houd in dat de class namen een goede benaming hebben. Als dit niet het geval is lezen screenreaders hem aan als "button". Dit is onhandig want gebruikers die een screenreader nodig hebben kunnen de website niet meer gebruiken.
+* Form elements hebben geassocieerde labels. Labels zorgen ervoor dat form controls de juiste beschikbare hulptekst voorlezen.
+
+
 
 ## Vastgestelde problemen:
 Volgens de accessibility test van lighthouse heeft de [9292.nl](https://9292.nl/) website deze problemen:
