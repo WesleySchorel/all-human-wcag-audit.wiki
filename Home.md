@@ -7,6 +7,15 @@ Volgens de accessibility test van lighthouse heeft de [9292.nl](https://9292.nl/
 
 ![image](https://user-images.githubusercontent.com/112857487/197853145-8b6249cf-0a44-4f89-8fc6-287a9ec3b4a3.png)
 
+Volgens de toegankelijkheids test van Lighthouse is de [9292.nl](https://9292.nl/) website geslaagd voor de volgende audits:
+![image](https://user-images.githubusercontent.com/112857487/197983975-1d22531f-1ad4-4801-bcc3-ecb01ca026e7.png)
+
+![image](https://user-images.githubusercontent.com/112857487/197984127-4077dec5-43b4-41aa-b388-347e804bdbb4.png)
+
+![image](https://user-images.githubusercontent.com/112857487/197984198-624e520e-0db5-4494-bf50-dc28cea6170f.png)
+
+
+
 ## Vastgestelde problemen:
 Volgens de accessibility test van lighthouse heeft de [9292.nl](https://9292.nl/) website deze problemen:
 * [aria-*] attributes komen niet overeen met hun roles.
