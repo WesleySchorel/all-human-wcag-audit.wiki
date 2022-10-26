@@ -56,7 +56,7 @@ Alles waar je door middel van de tab toets kan komen kan je een interactie doen.
 Er is geen sprake van content die niet zichtbaar is.
 
 ### Navigatie met screenreader
-
+Screenreader niet beschikbaar. De screenreader werkt niet op de [9292.nl](https://9292.nl/) website.
 
 
 
