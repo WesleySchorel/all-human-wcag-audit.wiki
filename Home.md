@@ -50,7 +50,7 @@ Ik heb de [9292.nl](https://9292.nl/) website handmatig getest zoals het artikel
 Ik ben begonnen met het doorlopen van de website. Met behulp van de tab toets kan je volledig besturen.
 
 **Just because something is focusable doesn’t mean it’s usable:**
-Alles waar je door middel van de tab toets kan komen kan je een interactie doen.
+Er is sprake van focus op de website. Als je iets selecteert zie je wat er is geselecteerd. Overal waar je door middel van de tab toets kan komen kan je een interactie doen. Dit is goed. Het is erg toegankelijk voor mensen die alleen het toetsenbord gebruiken.
 
 **Don’t forget offscreen content:**
 Er is geen sprake van content die niet zichtbaar is.
@@ -59,6 +59,9 @@ Er is geen sprake van content die niet zichtbaar is.
 Screenreader niet beschikbaar. De screenreader werkt niet op de [9292.nl](https://9292.nl/) website.
 
 
+## Conclusie:
+### Lighthouse
+Met een score van 92 is de website al een hele eind opwweg. De website is erg toegankelijk, maar er zijn een paar dingen die verbeterd kunnen worden waardoor de website nog toegankelijker wordt. 
 
-
-
+### Handmatig
+De website is erg toegankelijk voor mensen die alleen het toetsenbord gebruiken. Alles werkt zoals het hoort. Echter kan de screenreader de website niet lezen waardoor mensen die afhankelijk zijn van een screenreader de website niet gebruiken. Dit is niet goed dus hier moet aangewerkt worden.
