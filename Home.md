@@ -61,7 +61,7 @@ Screenreader niet beschikbaar. De screenreader werkt niet op de [9292.nl](https:
 
 ## Conclusie:
 **Lighthouse**
-Met een score van 92 is de website al een hele eind opwweg. De website is erg toegankelijk, maar er zijn een paar dingen die verbeterd kunnen worden waardoor de website nog toegankelijker wordt. 
+Met een score van 92 is de website al een hele eind opweg. De website is erg toegankelijk, maar er zijn een paar dingen die verbeterd kunnen worden waardoor de website nog toegankelijker wordt. 
 
 **Handmatig**
 De website is erg toegankelijk voor mensen die alleen het toetsenbord gebruiken. Alles werkt zoals het hoort. Echter kan de screenreader de website niet lezen waardoor mensen die afhankelijk zijn van een screenreader de website niet gebruiken. Dit is niet goed dus hier moet aangewerkt worden.
